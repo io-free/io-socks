@@ -13,4 +13,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
   Coming from io-proxy, `io_proxy::socks::v5::{address, connect, reply}` become `io_socks::rfc1928::{address, connect, reply}` and `io_proxy::socks::v5::auth` becomes `io_socks::rfc1929`. The handshake is bounded by `Yields<NetRead> + Yields<NetWrite>` in place of `coroutine::ProxyIo`, and there is no `client::run`: a host pumps it, as io-net-std does. The `client` feature pulls io-free and io-net, which holds the network requests since io-free's split of 2026-12-13.
 
-[unreleased]: https://github.com/pimalaya/io-socks/compare/root..HEAD
+[unreleased]: https://github.com/io-free/io-socks/compare/root..HEAD

@@ -8,4 +8,4 @@
 
 ## Reporting a Vulnerability
 
-https://github.com/pimalaya/io-socks/issues
+https://github.com/io-free/io-socks/issues

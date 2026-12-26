@@ -2,7 +2,7 @@
 
 I/O-free SOCKS5 client handshake for Rust
 
-The SOCKS5 `CONNECT` handshake written as a `no_std` [io-free](https://github.com/pimalaya/io-free) coroutine on [io-net](https://github.com/pimalaya/io-net)'s requests. It asks its host to read and write a stream already open to the proxy, and stops exactly at the tunnel's first byte, ready for TLS or a plaintext protocol. The crate never opens a socket: the connect to the proxy, and the decision to use one, stay with the caller.
+The SOCKS5 `CONNECT` handshake written as a `no_std` [io-free](https://github.com/io-free/io-free) coroutine on [io-net](https://github.com/io-free/io-net)'s requests. It asks its host to read and write a stream already open to the proxy, and stops exactly at the tunnel's first byte, ready for TLS or a plaintext protocol. The crate never opens a socket: the connect to the proxy, and the decision to use one, stay with the caller.
 
 ```rust
 use std::error::Error;
